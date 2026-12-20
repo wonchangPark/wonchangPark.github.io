@@ -25,7 +25,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,p
 .home-intro{padding:48px 0 36px;border-bottom:1px solid var(--line)}
 .home-intro h1{margin-top:12px;font-size:48px;line-height:1.2;font-weight:800;letter-spacing:-.045em}
 .home-statement{margin-top:14px;font-size:26px;font-weight:700;line-height:1.4;letter-spacing:-.03em}
-.home-profile{margin-top:8px;color:var(--muted);font-size:17px}
 .button{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:10px 20px;border-radius:var(--radius);font-weight:650;border:1px solid var(--line)}
 .button.primary{background:var(--blue);color:#fff;border-color:var(--blue)}.button.primary:hover{background:var(--blue-strong)}.home-intro .button{margin-top:16px}
 .section-head{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:30px 0 8px}
@@ -97,14 +96,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,p
 .project-detail{scroll-margin-top:0;border-top:1px solid var(--line);padding:36px 0;display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px}
 .project-detail h2{font-size:28px;letter-spacing:-.035em;line-height:1.35}.project-detail .project-focus{margin-top:10px;color:var(--muted);font-size:16px}
 .project-detail-body p{margin-bottom:20px;font-size:17px;line-height:1.85}.project-detail .post-row--compact h3{font-size:18px}.project-detail .post-row--compact .post-description{font-size:14px}
-.project-page{margin-bottom:64px}.resume-intro{max-width:880px}.resume-project-summary{margin-bottom:20px;color:var(--muted)}.project-reading-title{font-size:16px;font-weight:650;margin:24px 0 0}.resume-content{max-width:880px;margin-bottom:80px}
-.resume-section{border-top:1px solid var(--line);padding:30px 0}.resume-section>h2{font-size:26px;margin-bottom:28px;letter-spacing:-.025em}
-.career-entry+.career-entry{margin-top:42px}.career-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin-bottom:8px}
-.career-head h3{font-size:22px;letter-spacing:-.02em}.career-period{color:var(--muted);font-size:14px;white-space:nowrap}.career-role{color:var(--muted);margin-bottom:18px;font-size:15px}
-.experience-list{padding-left:20px}.experience-list li{margin-bottom:14px}.experience-list strong{display:block;font-weight:650}.experience-list p{color:var(--muted);margin-top:4px}
+.project-page{margin-bottom:64px}.project-reading-title{font-size:16px;font-weight:650;margin:24px 0 0}
 .experience-links{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:14px}
-.resume-skills{display:grid;grid-template-columns:140px minmax(0,1fr);gap:10px 24px}.resume-skills dt{font-weight:600}.resume-skills dd{margin:0;color:var(--muted)}
-.education-list{list-style:none;padding:0}.education-list li+li{margin-top:20px}.education-list strong{display:block}.education-list p{color:var(--muted);font-size:15px}
 .site-footer{border-top:1px solid var(--line);padding:12px 0;color:var(--muted);font-size:13px}.footer-inner{display:flex;justify-content:flex-end}.footer-inner a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:1000px){
   .project-row{grid-template-columns:48px minmax(0,1fr);gap:16px}.project-actions{grid-column:2;gap:24px;margin-top:-10px}
@@ -117,7 +110,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,p
 @media(max-width:640px){
   .site-shell{width:calc(100% - 40px)}.nav{gap:12px}.brand{font-size:20px}.nav-links{gap:8px;font-size:13px}
   .home-intro{padding:32px 0 28px}.home-intro h1{font-size:32px}.home-statement{font-size:20px;line-height:1.55;margin-top:14px}
-  .home-profile{font-size:14px;margin-top:12px}.home-intro .button{font-size:15px}
+  .home-intro .button{font-size:15px}
   .section-head{gap:12px;margin-top:26px}.section-head h2{font-size:24px}.section-link{font-size:12px;gap:5px}
   .project-row{grid-template-columns:30px minmax(0,1fr);gap:12px;padding:20px 0}.project-number{font-size:18px}
   .project-row h3{font-size:22px}.project-focus{font-size:16px;margin-top:6px;line-height:1.5}.project-description{font-size:15px;margin-top:8px;line-height:1.75}
@@ -133,12 +126,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,p
   .reading-grid{margin-bottom:48px}.article-body{font-size:17px;line-height:1.85}.article-body h2{margin-top:40px;font-size:24px}
   .article-body h3{margin-top:28px;font-size:21px}.article-body pre{padding:18px;font-size:12.5px}.article-body blockquote{padding:18px}
   .project-detail{grid-template-columns:1fr;gap:20px;padding:28px 0}.project-detail h2{font-size:25px}.project-detail-body p{font-size:16px}
-  .career-head{align-items:flex-start;flex-direction:column;gap:4px}.career-head h3{font-size:21px}.resume-section>h2{font-size:24px}
-  .resume-skills{grid-template-columns:1fr;gap:4px}.resume-skills dd+dt{margin-top:14px}
   .footer-inner{justify-content:flex-start}.home-writing{margin-bottom:48px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{
   .site-header,.site-footer,.skip-link,.toc,.mobile-toc{display:none}.site-shell{width:100%;max-width:none}.page-intro{padding-top:0}
-  .resume-content{max-width:none}a{text-decoration:underline}.career-entry,.resume-section{break-inside:avoid}
+  a{text-decoration:underline}
 }

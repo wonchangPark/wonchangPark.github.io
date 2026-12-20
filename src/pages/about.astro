@@ -11,7 +11,7 @@ const posts = await getRepresentativePosts();
     <header class="page-intro">
       <p class="eyebrow">Projects</p><h1>문제에서 설계까지</h1>
       <p class="lead">이벤트·가격 처리와 정산 아키텍처, 제품으로 연결한 도메인 설계 경험입니다.</p>
-      <div class="experience-links"><a class="section-link" href="/resume/">경력 보기 <Icon /></a><a class="section-link" href="/posts/">기술 글 읽기 <Icon /></a></div>
+      <div class="experience-links"><a class="section-link" href="/posts/">기술 글 읽기 <Icon /></a></div>
     </header>
     {projects.map((project, index) => <section id={project.id} class="project-detail" aria-labelledby={`${project.id}-title`}>
       <header><p class="eyebrow">{String(index + 1).padStart(2, "0")}</p><h2 id={`${project.id}-title`}>{project.name}</h2><p class="project-focus">{project.focus}</p></header>
