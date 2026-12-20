@@ -4,7 +4,12 @@ import sitemap from "@astrojs/sitemap";
 
 export default defineConfig({
   site: "https://wonchangpark.github.io",
-  integrations: [mdx(), sitemap({ filter: (url) => new URL(url).pathname !== "/resume/" })],
+  integrations: [
+    mdx(),
+    sitemap({
+      filter: (url) => !["/resume/", "/posts/settlement-daily-pay-planning/"].includes(new URL(url).pathname)
+    })
+  ],
   markdown: {
     shikiConfig: {
       theme: "github-dark-default"
