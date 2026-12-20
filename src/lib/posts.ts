@@ -18,7 +18,7 @@ export async function getRepresentativePosts() {
 const compactDescriptions: Record<string, string> = {
   "event-template-centered-modeling": "상품의 정체성과 운영 단위, 저장한 계산 결과의 변경 책임을 나눈 설계입니다.",
   "outbox-sqs-price-recalculation": "Outbox와 SQS 재처리 경로로 저장과 가격 계산의 실패 경계를 나눴습니다.",
-  "settlement-cost-confirmation-snapshot": "변경 가능한 입력과 확정 결과를 나누고 외부 처리의 실패 경계를 설계한 기록입니다.",
+  "settlement-cost-confirmation-snapshot": "멱등성 키로 반복 요청을 검사하고, 타임아웃 뒤 PG에서 원거래 결과를 확인한 과정을 다룹니다.",
   "walking-travel-linear-route-domain": "걷는 길을 선형 경로로 저장하고 코스·구간·진행·완주 모델로 연결했습니다.",
   "event-approval-jsonb-snapshot": "승인 전 요청을 스냅샷으로 보존하고 운영 데이터와 분리한 설계입니다."
 };

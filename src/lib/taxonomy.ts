@@ -13,7 +13,7 @@ const topicLabels: Record<(typeof topicIds)[number], string> = {
 };
 
 export const technologyTags = [
-  "Spring", "JPA", "PostgreSQL", "PostGIS", "GeoJSON", "TypeScript", "Supabase",
+  "Spring", "JPA", "PostgreSQL", "Redis", "PostGIS", "GeoJSON", "TypeScript", "Supabase",
   "Flyway", "Terraform", "Docker",
   "GitHub Actions", "OAuth 2.0", "OpenID Connect", "ECS", "ECR",
   "ALB", "S3", "SQS", "CloudWatch", "EventBridge", "KMS", "Secrets Manager"
